@@ -1,0 +1,17 @@
+data/
+node_modules/
+.env
+
+.env
+.env.local
+.env.*
+!.env.example
+node_modules/
+data/
+
+.env
+.env.local
+.env.*
+!.env.example
+node_modules/
+data/
